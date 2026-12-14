@@ -1,0 +1,20 @@
+databases:
+  - name: busk-db
+    plan: free
+    databaseName: be_busk_a_move
+
+services:
+  - type: web
+    name: filosoho-be-busk-a-move
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev --ignore-scripts
+    startCommand: node listen.js
+    healthCheckPath: /api
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: busk-db
+          property: connectionString
