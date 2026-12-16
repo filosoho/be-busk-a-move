@@ -44,7 +44,7 @@ exports.generateBuskDataUk = (numRecords) => {
       },
       busk_location_name: getRandomCity(),
       busk_time_date: buskDate,
-      username: faker.internet.userName(),
+      username: faker.internet.username(),
       user_image_url: faker.image.avatar(),
       busk_about_me: faker.lorem.paragraph(),
       busk_setup: faker.lorem.sentence(),

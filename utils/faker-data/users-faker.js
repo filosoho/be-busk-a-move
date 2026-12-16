@@ -56,7 +56,7 @@ exports.generateUser = () => {
   const userInstruments = shuffledInstruments.slice(0, randomInstrumentsLength);
 
   return {
-    username: faker.internet.userName(),
+    username: faker.internet.username(),
     full_name: faker.person.fullName(),
     user_email: faker.internet.email(),
     user_password: exports.generateValidPassword(),
