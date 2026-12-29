@@ -26,16 +26,16 @@
     "jest": "^30.5.2",
     "jest-extended": "^5.0.3",
     "jest-sorted": "^1.0.15",
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.15",
     "pg-format": "^1.0.4",
     "supertest": "^7.3.2"
   },
   "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
     "express": "^4.22.3",
     "husky": "^8.0.2",
-    "pg": "^8.7.3"
+    "pg": "^8.23.1"
   },
   "jest": {
     "setupFilesAfterEnv": [
